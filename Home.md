@@ -1,1 +1,3 @@
-Welcome to the CTFd wiki!
+Welcome to the Toulouse Hacking Convention Scoreboard wiki!
+
+[Required Features](../Features)
